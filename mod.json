@@ -1,0 +1,16 @@
+{
+    "id": "StepHopper",
+    "name": "StepHopper",
+    "display_name": "Step Hopper",
+    "author": [
+        "Dervorce"
+    ],
+    "description": "Adds Step Hopper Challenge",
+    "prefix": "steph",
+    "main_file": "main.lua",
+    "priority": 0,
+    "badge_colour": "",
+    "badge_text_colour": "",
+    "version": "1.0.0",
+    "dependencies": []
+}
